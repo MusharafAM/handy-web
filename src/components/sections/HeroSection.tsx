@@ -2,10 +2,12 @@ import React from 'react';
 import Button from '@/components/ui/Button';
 import HeroMark from './HeroMark';
 import Highlight from '@/components/ui/Highlight';
+import HeroSnow from './HeroSnow';
 
 export default function HeroSection() {
   return (
     <section id="home" className="relative bg-white overflow-hidden">
+      <HeroSnow />
       <div className="max-w-6xl mx-auto px-5 sm:px-8 pt-24 pb-20 sm:pt-28 sm:pb-24 lg:min-h-[min(54rem,100svh)] flex flex-col items-center justify-center text-center">
         <HeroMark className="h-56 sm:h-72 w-full" />
         <h1 className="relative mt-8 sm:mt-10 text-5xl sm:text-7xl lg:text-8xl font-extrabold tracking-tight text-balance leading-[1.05]">
