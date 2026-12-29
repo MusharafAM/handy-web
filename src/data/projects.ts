@@ -3,19 +3,14 @@ import { ProjectItem } from '@/types';
 export const PROJECTS: ProjectItem[] = [
   {
     id: 'ain-masjid-system',
-    title: 'AIN',
-    subtitle: 'Masjid Management System',
+    title: 'Ain',
+    subtitle: 'Community management for masjids',
     description:
-      'A digital management solution designed to simplify Masjid administration and strengthen connectivity between management and the community.',
-    badge: 'Coming Soon',
-    tags: ['Management System', 'Community', 'Web Application'],
+      'Members, families, dues and announcements in one place. Simple on top, strong underneath.',
     logoSrc: '/images/ain-logo.png',
-    logoAlt: 'AIN - Masjid Management System Logo',
-    highlights: [
-      'Prayer times, Iqamah schedules & community notifications',
-      'Centralized records & administrative management',
-      'Community engagement & announcements portal',
-    ],
-    status: 'coming_soon',
+    logoAlt: 'Ain logo',
+    status: 'active',
+    caseStudyHref: '/ain',
+    websiteHref: 'https://ain.handysof.com',
   },
 ];
